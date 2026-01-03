@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 3</title>
+</head>
+<body>
+    
+    <button onclick="" type="button" id="dice_roll">Roll the dice</button>
+    <h2 id="dice1">This is where the number will generate</h2>
+    <h2 id="dice2">This is where the number will generate</h2>
+
+    <h1 id="sub_title"></h1>
+    <h2 id="date"></h2>
+
+    <script>
+        let x;
+        let y;
+
+        document.getElementById("dice_roll").onclick = function(){
+
+            x = Math.floor(Math.random() * 6) + 1;
+            y = Math.floor(Math.random() * 6) + 1;
+
+            document.getElementById("dice1").innerHTML = x;
+            document.getElementById("dice2").innerHTML = y;   
+        }
+        const date = new Date();
+
+        const year = date.getFullYear();
+        const month = date.getMonth();
+        const day = date.getDate();
+
+        document.getElementById("date").innerHTML = String(day) + "-" + String(month) + 1 + "-" + String(year)  
+
+        document.getElementById("sub_title").innerHTML = "This is the current date"
+    </script>
+
+</body>
+</html>
